@@ -1,36 +1,115 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎙️ Vocallabs.ai Clone
 
-## Getting Started
+A modern AI-powered voice assistant web application inspired by Vocallabs.ai. This project allows users to interact with an AI assistant through voice and text, providing a seamless conversational experience with speech recognition and speech synthesis capabilities.
 
-First, run the development server:
+## 🚀 Features
+
+* 🎤 Voice Input using Speech Recognition API
+* 🔊 AI Voice Responses with Text-to-Speech
+* 💬 Real-time Chat Interface
+* 📱 Fully Responsive Design
+* ⚡ Fast and Modern UI
+* 🌙 Clean User Experience
+* 🔄 Continuous Conversation Flow
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React.js
+* Next.js
+* TypeScript
+* Tailwind CSS
+
+### APIs & Features
+
+* Web Speech API
+* Speech Recognition
+* Speech Synthesis
+* AI Integration
+
+## 📂 Project Structure
+
+```bash
+vocallabs-clone/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── hooks/
+│   ├── utils/
+│   └── styles/
+│
+├── package.json
+├── tailwind.config.js
+└── README.md
+```
+
+## ⚙️ Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/yourusername/vocallabs-clone.git
+```
+
+### Navigate to Project Directory
+
+```bash
+cd vocallabs-clone
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎯 How It Works
 
-## Learn More
+1. User clicks the microphone button.
+2. Speech Recognition converts voice into text.
+3. The text is processed by the AI assistant.
+4. AI generates a response.
+5. Text-to-Speech converts the response into voice output.
+6. The conversation continues naturally.
 
-To learn more about Next.js, take a look at the following resources:
+## 📸 Screenshots
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Add your project screenshots here.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🔮 Future Improvements
 
-## Deploy on Vercel
+* User Authentication
+* Chat History Storage
+* Multiple AI Voices
+* Voice Customization
+* Multi-language Support
+* Real-time Streaming Responses
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🤝 Contributing
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Contributions are welcome. Feel free to fork the repository and submit a pull request.
+
+## 📄 License
+
+This project is created for educational and learning purposes.
+
+## 👨‍💻 Author
+
+Sneha Mishra
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
